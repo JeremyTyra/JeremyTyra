@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Jeremy 👋
 
-<!--
-**JeremyTyra/JeremyTyra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at Microsoft, building and thinking about **AI agents**: how they use tools, how to keep them safe, and how to know whether they actually work.
 
-Here are some ideas to get you started:
+## What I care about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Agent reliability: evaluating behavior (tool choice, ordering, guardrails), not just text
+- Tool use and MCP-style integrations
+- Practical, well-tested, well-documented code
+
+## Featured project
+
+**[agent-evals](https://github.com/JeremyTyra/agent-evals)**: a tiny, dependency-free harness for asserting on what tool-using agents *do*.
