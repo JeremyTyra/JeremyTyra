@@ -1,16 +1,13 @@
 # Jeremy Tyra
 
-**Customer-facing AI deployment and architecture.** I'm a Cloud Solution Architect at Microsoft with nearly six years of experience helping enterprises move AI from pilot to production, combining hands-on prototyping, human-centered design, and governance.
+**Customer-facing AI deployment and architecture.** I'm a Cloud Solution Architect at Microsoft with nearly eight years of experience helping enterprises move AI from pilot to production, combining hands-on prototyping, human-centered design, and governance.
 
 [LinkedIn](https://www.linkedin.com/in/jeremy-tyra-199740151/) · [FreshTrack](https://freshtrackbyjeremy.netlify.app/)
 
 ## Background
 
 - **Microsoft, Cloud Solution Architect.** Enterprise AI deployment, solution architecture, customer discovery, adoption, automation, governance and executive engagement. Azure OpenAI, Copilot Studio, Power Platform, Dataverse, REST APIs and Python. Supported a $60M Copilot engagement involving 30,000+ licenses, delivered $617K in net-new professional services, and delivered enterprise solutions supporting 1,000+ users.
-- **Northwestern University, M.S. in Information Systems (Artificial Intelligence).**
-- **Northrop Grumman, Principal Human Factors and UX Engineer.**
-- **Georgia Tech Research Institute, UX Research Scientist.**
-- **U.S. Air Force veteran.**
+-
 
 ## Flagship project: [civic-agent-platform](https://github.com/JeremyTyra/civic-agent-platform)
 
